@@ -1,103 +1,161 @@
 export const profile = {
-  name: "John Smith",
-  title: "Civil Engineer",
+  name: "Nayan Tariq",
+  title: "Consultant Civil Engineer",
   tagline:
-    "Professional civil engineer specializing in structural design, project planning, site supervision, and infrastructure development.",
-  location: "London, United Kingdom",
-  email: "johnsmith@example.com",
-  phone: "+44 7000 000000",
-  linkedin: "https://linkedin.com",
-  cvUrl: "/documents/cv.pdf",
+    "Motivated and detail-oriented Consultant Civil Engineer specializing in civil engineering consultancy, CAD design, site assessment, health and safety inspections, and construction planning for residential and commercial developments.",
+  location: "United Kingdom",
+  email: "nayantariq880@gmail.com",
+  phone: "07448566336",
+  linkedin: "#",
+  cvUrl: "/documents/nayan-tariq-cv.pdf",
 };
 
 export const stats = [
   {
-    value: "10+",
-    label: "Projects Completed",
-  },
-  {
-    value: "5+",
+    value: "2+",
     label: "Years Experience",
   },
   {
-    value: "6+",
-    label: "Certifications",
+    value: "3+",
+    label: "Portfolio Projects",
+  },
+  {
+    value: "1:1",
+    label: "First Class Honours",
   },
 ];
 
 export const about = {
-  heading: "About Me",
+  heading: "About Nayan Tariq",
   description:
-    "I am a civil engineer with experience in planning, designing, and managing construction and infrastructure projects. My work focuses on delivering safe, practical, and cost-effective engineering solutions for private developers, public agencies, contractors, and project stakeholders.",
+    "Nayan Tariq is a motivated and detail-oriented Civil Engineer with a strong academic background and practical industry experience in construction consultancy and site assessment. He specializes in providing engineering consultation, CAD design solutions, and project support for residential and commercial developments. With hands-on experience in client communication, health and safety inspections, and technical planning, he aims to deliver efficient, practical, and high-quality engineering solutions.",
   highlights: [
-    "Structural and infrastructure project experience",
-    "Strong understanding of site supervision and construction workflows",
-    "Experience with drawings, BOQ, estimation, and project coordination",
-    "Focused on quality, safety, and timely delivery",
+    "BEng Civil Engineering graduate from the University of Derby with First Class Honours.",
+    "Practical experience as an Intern Civil Engineer Consultant at Elliot Construction.",
+    "Experienced in CAD design, technical drawings, site assessment, and client consultation.",
+    "Focused on modern construction practices, structural planning, and practical engineering solutions.",
   ],
 };
 
+export const education = [
+  {
+    degree: "BEng Civil Engineering",
+    university: "University of Derby",
+    duration: "2022 – 2025",
+    achievement: "Achieved First Class Honours (1:1)",
+  },
+];
+
+export const experience = [
+  {
+    company: "Elliot Construction",
+    position: "Intern Civil Engineer Consultant",
+    duration: "2023 – 2025",
+    responsibilities: [
+      "Preparing CAD designs and technical drawings",
+      "Assisting with civil engineering consultancy tasks",
+      "Communicating and dealing with clients professionally",
+      "Visiting project sites for assessment and evaluation",
+      "Conducting health and safety inspections",
+      "Guiding clients regarding construction and engineering solutions",
+      "Supporting project planning and coordination activities",
+    ],
+  },
+];
+
 export const expertise = [
-  "Structural Engineering",
-  "Site Supervision",
-  "Construction Management",
-  "Project Planning",
-  "Quantity Surveying",
-  "BOQ & Estimation",
-  "AutoCAD Drafting",
-  "Civil 3D",
+  "Civil Engineering Consultancy",
+  "CAD Designing",
+  "Site Assessment & Inspection",
+  "Health & Safety Checks",
+  "Client Consultation",
+  "Construction Planning",
+  "Technical Drawing Preparation",
+  "Project Coordination",
 ];
 
 export const projects = [
   {
-    title: "Residential Building Development",
-    location: "London, UK",
-    category: "Structural Design",
+    title: "Residential Building Planning & Site Assessment",
+    location: "United Kingdom",
+    category: "Residential Construction",
     year: "2024",
-    role: "Civil Engineer",
+    role: "Civil Engineering Support",
     description:
-      "Worked on structural planning, drawings coordination, and site supervision for a residential building project.",
+      "Worked on residential construction planning and site assessment projects, assisting in evaluating site conditions, preparing technical recommendations, and supporting project execution processes.",
+    responsibilities: [
+      "Site inspections",
+      "Assessment reporting",
+      "Client consultation",
+      "Technical support",
+    ],
+    tools: ["AutoCAD", "Civil Engineering Design Tools"],
     image: "/images/projects/project-1.jpg",
   },
   {
-    title: "Road Infrastructure Project",
-    location: "Birmingham, UK",
-    category: "Infrastructure",
-    year: "2023",
-    role: "Site Engineer",
+    title: "CAD Drafting & Structural Layout Projects",
+    location: "United Kingdom",
+    category: "CAD Design & Drafting",
+    year: "2024",
+    role: "CAD Design Support",
     description:
-      "Supported project execution, site inspections, material tracking, and progress reporting for a road development project.",
+      "Prepared technical CAD drawings and structural layouts for construction-related projects, ensuring compliance with engineering standards and client requirements.",
+    responsibilities: [
+      "CAD drafting",
+      "Technical drawing preparation",
+      "Layout planning",
+      "Design modifications",
+    ],
+    tools: ["AutoCAD"],
     image: "/images/projects/project-2.jpg",
   },
   {
-    title: "Commercial Building Renovation",
-    location: "Manchester, UK",
-    category: "Construction Management",
+    title: "Construction Health & Safety Assessment",
+    location: "United Kingdom",
+    category: "Site Inspection & Safety",
     year: "2023",
-    role: "Project Coordinator",
+    role: "Site Assessment Support",
     description:
-      "Assisted with project planning, contractor coordination, quantity estimation, and quality control documentation.",
+      "Participated in site visits and inspections to ensure construction projects complied with health and safety regulations and industry standards.",
+    responsibilities: [
+      "Health and safety inspections",
+      "Site evaluation",
+      "Risk identification",
+      "Reporting and recommendations",
+    ],
+    tools: ["Site Inspection", "Risk Assessment", "Reporting"],
     image: "/images/projects/project-3.jpg",
   },
 ];
 
 export const certifications = [
   {
-    title: "AutoCAD Professional Certification",
-    issuer: "Autodesk",
-    year: "2023",
-    fileUrl: "/images/certifications/certificate-1.jpg",
-  },
-  {
-    title: "Construction Safety Training",
-    issuer: "Professional Training Institute",
-    year: "2022",
-    fileUrl: "/images/certifications/certificate-2.jpg",
-  },
-  {
-    title: "Project Management Fundamentals",
-    issuer: "Engineering Training Academy",
-    year: "2022",
+    title: "Certifications & Licenses",
+    issuer: "Currently no additional certifications or licenses",
+    year: "To be updated",
     fileUrl: "#",
+  },
+];
+
+export const services = [
+  {
+    title: "Civil Engineering Consultancy",
+    description:
+      "Professional support for residential and commercial construction projects, including technical planning, advice, and project coordination.",
+  },
+  {
+    title: "CAD Design & Drafting",
+    description:
+      "Preparation of technical CAD drawings, structural layouts, and design modifications using AutoCAD.",
+  },
+  {
+    title: "Site Assessment & Inspection",
+    description:
+      "Site visits, condition assessments, safety checks, reporting, and practical construction recommendations.",
+  },
+  {
+    title: "Client Consultation",
+    description:
+      "Clear communication with clients to understand project needs and provide practical civil engineering guidance.",
   },
 ];
