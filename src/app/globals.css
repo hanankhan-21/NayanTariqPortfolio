@@ -1,26 +1,114 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-void: #06070d;
+  --bg-deep: #0b0d16;
+  --bg-surface: #111520;
+  --bg-raised: #171b2a;
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-mid: rgba(255, 255, 255, 0.12);
+  --border-bright: rgba(240, 165, 0, 0.4);
+
+  --gold: #f0a500;
+  --gold-light: #ffbe2e;
+  --gold-dim: rgba(240, 165, 0, 0.15);
+
+  --steel: #8a97b0;
+  --steel-light: #c8d4e8;
+  --steel-dim: rgba(138, 151, 176, 0.15);
+
+  --blueprint: #1a3f6f;
+  --blueprint-glow: rgba(26, 63, 111, 0.6);
+
+  --text-primary: #e8edf5;
+  --text-secondary: #8a97b0;
+  --text-muted: #4a5568;
+
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-body: "Barlow", sans-serif;
+  --font-mono: "Share Tech Mono", monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) var(--bg-deep);
 }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Blueprint grid background utility */
+.blueprint-grid {
+  background-image:
+    linear-gradient(rgba(26, 63, 111, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26, 63, 111, 0.15) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.blueprint-grid-fine {
+  background-image:
+    linear-gradient(rgba(26, 63, 111, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26, 63, 111, 0.08) 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+/* Noise texture overlay */
+.noise::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Gold shimmer line */
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.6;
+}
+
+/* Glowing amber focus ring */
+input:focus, textarea:focus {
+  outline: none;
+}
+
+/* Section label mono style */
+.label-mono {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Perspective container for 3D cards */
+.perspective-container {
+  perspective: 1000px;
+}
+
+/* Gradient text */
+.text-gradient-gold {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold), #c47a00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
